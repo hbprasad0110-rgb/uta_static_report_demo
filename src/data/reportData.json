@@ -1,0 +1,23 @@
+{
+  "institution": "University Demo",
+  "year": 2025,
+  "respondents": 842,
+  "satisfaction": [
+    {
+      "category": "Mentoring",
+      "score": 78
+    },
+    {
+      "category": "Resources",
+      "score": 71
+    },
+    {
+      "category": "Leadership",
+      "score": 66
+    },
+    {
+      "category": "Climate",
+      "score": 74
+    }
+  ]
+}
